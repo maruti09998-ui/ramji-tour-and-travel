@@ -1,0 +1,115 @@
+[
+  {
+    "id": "p1",
+    "title": "Golden Triangle Tour",
+    "duration": "6 Days",
+    "budget": "₹800",
+    "category": "Heritage",
+    "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "description": "Explore the rich heritage and architectural marvels of Delhi, Agra, and Jaipur.",
+    "places": [
+      "Delhi",
+      "Agra",
+      "Jaipur"
+    ]
+  },
+  {
+    "id": "p2",
+    "title": "Kerala Backwaters & Beaches",
+    "duration": "7 Days",
+    "budget": "₹950",
+    "category": "Relaxation",
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "description": "Relax in the serene backwaters of Alleppey and the sun-kissed beaches of Kovalam.",
+    "places": [
+      "Alleppey",
+      "Kovalam",
+      "Munnar"
+    ]
+  },
+  {
+    "id": "p3",
+    "title": "Mystical Nepal Expedition",
+    "duration": "10 Days",
+    "budget": "₹1,200",
+    "category": "Adventure",
+    "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "description": "Discover the ancient temples of Kathmandu and the stunning Himalayan peaks of Pokhara.",
+    "places": [
+      "Kathmandu",
+      "Pokhara",
+      "Lumbini"
+    ]
+  },
+  {
+    "id": "p4",
+    "title": "Enchanting Kashmir Valley",
+    "duration": "5 Days",
+    "budget": "₹750",
+    "category": "Family",
+    "image": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "description": "Experience paradise on earth with pristine lakes, snow-capped mountains, and lush valleys.",
+    "places": [
+      "Srinagar",
+      "Gulmarg",
+      "Pahalgam"
+    ]
+  },
+  {
+    "id": "p5",
+    "title": "Goa Beach Party & Serenity",
+    "duration": "4 Days",
+    "budget": "₹450",
+    "category": "Relaxation",
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "description": "Enjoy the ultimate coastal vibe with vibrant nightlife and serene, sandy beaches.",
+    "places": [
+      "North Goa",
+      "South Goa",
+      "Dudhsagar"
+    ]
+  },
+  {
+    "id": "p6",
+    "title": "Andaman Scuba Adventure",
+    "duration": "8 Days",
+    "budget": "₹1,100",
+    "category": "Adventure",
+    "image": "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "description": "Dive into the crystal-clear waters of the Andaman Islands and explore vibrant coral reefs.",
+    "places": [
+      "Port Blair",
+      "Havelock",
+      "Neil Island"
+    ]
+  },
+  {
+    "id": "p7",
+    "title": "European Highlights",
+    "duration": "12 Days",
+    "budget": ",500",
+    "category": "Premium",
+    "image": "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "description": "Experience the magic of Paris, Rome, and Venice in one incredible journey.",
+    "places": [
+      "Paris",
+      "Rome",
+      "Venice",
+      "Zurich"
+    ]
+  },
+  {
+    "id": "p8",
+    "title": "Tropical Maldives Escape",
+    "duration": "5 Days",
+    "budget": ",800",
+    "category": "Honeymoon",
+    "image": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "description": "Unwind in luxury overwater villas with endless ocean views.",
+    "places": [
+      "Male",
+      "Maafushi",
+      "Biyadhoo"
+    ]
+  }
+]

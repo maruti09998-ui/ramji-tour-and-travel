@@ -1,0 +1,46 @@
+[
+  {
+    "id": "d1",
+    "title": "Royal Jaipur Heritage",
+    "location": "Jaipur, India",
+    "duration": "3-5 Days",
+    "price": "₹300",
+    "image": "https://images.unsplash.com/photo-1477587458883-47145ed94245?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "description": "Jaipur, the famed Pink City, with its varied landscape of hills and mountains, rugged forts, majestic palaces, and deeply spiritual culture.",
+    "lat": 26.9124,
+    "lng": 75.7873
+  },
+  {
+    "id": "d2",
+    "title": "Kathmandu Valley",
+    "location": "Nepal",
+    "duration": "4-6 Days",
+    "price": "₹450",
+    "image": "https://images.unsplash.com/photo-1581881067989-7e3eaf45f4f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "description": "The cultural heart of Nepal, featuring ancient stupas, intricate woodwork, vibrant markets, and views of the stunning Himalayan mountains.",
+    "lat": 27.7172,
+    "lng": 85.3240
+  },
+  {
+    "id": "d3",
+    "title": "Munnar, Kerala",
+    "location": "India",
+    "duration": "3-4 Days",
+    "price": "₹350",
+    "image": "https://images.unsplash.com/photo-1589182373726-e4f658ab50f0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "description": "Munnar is a tranquil hill station in Kerala, famous for its lush tea estates, misty valleys, rare flora and fauna, and refreshing climate.",
+    "lat": 10.0889,
+    "lng": 77.0595
+  },
+  {
+    "id": "d4",
+    "title": "Pokhara",
+    "location": "Nepal",
+    "duration": "3-5 Days",
+    "price": "₹400",
+    "image": "https://images.unsplash.com/photo-1543731068-7e0f5beff43a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "description": "A picturesque city set beside the serene Phewa Lake and surrounded by the towering Annapurna range, offering a mix of relaxation and adventure.",
+    "lat": 28.2096,
+    "lng": 83.9856
+  }
+]

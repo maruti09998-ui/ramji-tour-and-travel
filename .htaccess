@@ -1,0 +1,22 @@
+<IfModule mod_headers.c>
+    # Prevent browsers from incorrectly detecting non-scripts as scripts
+    Header set X-Content-Type-Options "nosniff"
+
+    # Prevent site from being embedded in iframes
+    Header set X-Frame-Options "DENY"
+
+    # Enable browser XSS protection
+    Header set X-XSS-Protection "1; mode=block"
+
+    # Enforce HTTPS
+    Header set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+
+    # Control referrer information
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+    
+    # Restrict permissions for device APIs
+    Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+# Disable directory browsing
+Options -Indexes
